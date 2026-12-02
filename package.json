@@ -1,0 +1,19 @@
+{
+  "name": "concept-to-spec",
+  "version": "0.3.0",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "npm run kb:test && npm run rag:test && npm run install:test",
+    "kb:test": "node --test skills/setup-concept-to-spec/assets/tools/kb/check.test.mjs skills/setup-concept-to-spec/assets/tools/kb/rag-chain.test.mjs skills/setup-concept-to-spec/assets/tools/kb/guards.test.mjs skills/setup-concept-to-spec/assets/tools/kb/docs-index.test.mjs skills/setup-concept-to-spec/assets/tools/kb/skills.test.mjs",
+    "rag:test": "cd skills/setup-concept-to-spec/assets/rag && python3 -m unittest discover -s tests",
+    "install:test": "python3 -m unittest discover -s tests",
+    "kb:skills": "node skills/setup-concept-to-spec/assets/tools/kb/skills.mjs . --dir skills --dir .claude/skills",
+    "kb:gate": "node skills/setup-concept-to-spec/assets/tools/kb/check.mjs --strict && node skills/setup-concept-to-spec/assets/tools/kb/rag-chain.mjs --strict && npm run kb:skills",
+    "plugin:validate": "claude plugin validate . --strict"
+  }
+}

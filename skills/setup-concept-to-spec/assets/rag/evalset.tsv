@@ -1,0 +1,1 @@
+# kind	set	route	expected(쉼표)	question   kind: hit(하나라도 5위 안), all(모두 5위 안), unknown(없는 번호)  set: main, holdout

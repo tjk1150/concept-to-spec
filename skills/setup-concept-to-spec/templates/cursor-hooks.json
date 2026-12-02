@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "hooks": {
+    "beforeSubmitPrompt": [
+      {
+        "command": "python3 {hooks} prompt cursor"
+      }
+    ],
+    "afterAgentResponse": [
+      {
+        "command": "python3 {hooks} reply cursor"
+      }
+    ],
+    "stop": [
+      {
+        "command": "python3 {hooks} stop cursor"
+      }
+    ],
+    "sessionEnd": [
+      {
+        "command": "python3 {hooks} end cursor"
+      }
+    ]
+  }
+}

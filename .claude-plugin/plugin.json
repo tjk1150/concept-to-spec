@@ -1,0 +1,25 @@
+{
+  "name": "concept-to-spec",
+  "version": "0.3.0",
+  "description": "Interview the owner, keep the conversation (RAG), and turn what was decided into decision records and policy documents. Works in Claude Code, Codex CLI, Gemini CLI and Cursor.",
+  "repository": "https://github.com/tjk1150/concept-to-spec",
+  "keywords": [
+    "interview",
+    "rag",
+    "policy",
+    "spec",
+    "decisions"
+  ],
+  "author": {
+    "name": "tjk1150",
+    "url": "https://github.com/tjk1150"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/baseline",
+    "./skills/interview",
+    "./skills/policy",
+    "./skills/setup-concept-to-spec",
+    "./skills/spec-review"
+  ]
+}

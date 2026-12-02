@@ -1,0 +1,3 @@
+interface:
+  display_name: "Policy"
+  short_description: "Turn decisions into policy entries"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup concept-to-spec"
+  short_description: "Install RAG, checks and docs into this project"
+policy:
+  allow_implicit_invocation: false

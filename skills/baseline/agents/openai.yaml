@@ -1,0 +1,3 @@
+interface:
+  display_name: "Baseline"
+  short_description: "Compare a design with reference findings"

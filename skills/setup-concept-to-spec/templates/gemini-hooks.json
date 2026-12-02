@@ -1,0 +1,37 @@
+{
+  "hooks": {
+    "BeforeAgent": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 {hooks} prompt gemini",
+            "timeout": 20000
+          }
+        ]
+      }
+    ],
+    "AfterAgent": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 {hooks} stop gemini",
+            "timeout": 30000
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 {hooks} end gemini",
+            "timeout": 30000
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+# concept-to-spec: the saved conversations stay on this machine
+/rag/raw/
+/rag/index/
+/rag/ledger/
+/rag/state/
+/rag/sessions/
+/rag/hooks.log
+__pycache__/

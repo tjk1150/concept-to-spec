@@ -1,0 +1,18 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.DS_Store
+.claude/settings.local.json
+__pycache__/
+
+# saved conversations never belong in this repo, wherever a test or a trial run puts them
+**/rag/raw/
+**/rag/index/
+**/rag/ledger/
+**/rag/state/
+**/rag/sessions/
+**/rag/hooks.log

@@ -1,0 +1,9 @@
+{
+  "test": "npm run kb:test && npm run rag:test",
+  "kb:check": "node tools/kb/check.mjs",
+  "kb:rag": "node tools/kb/rag-chain.mjs",
+  "kb:gate": "node tools/kb/check.mjs --strict && node tools/kb/rag-chain.mjs --strict && node tools/kb/skills.mjs",
+  "kb:test": "node --test tools/kb/check.test.mjs tools/kb/rag-chain.test.mjs tools/kb/guards.test.mjs tools/kb/docs-index.test.mjs tools/kb/skills.test.mjs",
+  "rag:test": "cd rag && python3 -m unittest discover -s tests",
+  "kb:skills": "node tools/kb/skills.mjs"
+}

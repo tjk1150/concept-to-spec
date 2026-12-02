@@ -1,0 +1,3 @@
+interface:
+  display_name: "Spec review"
+  short_description: "Check policy text against its decisions"

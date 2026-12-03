@@ -103,5 +103,6 @@ npx skills@latest add tjk1150/concept-to-spec -g -a codex
 - 단계 스킬: [interview](skills/interview/SKILL.md), [policy](skills/policy/SKILL.md), [spec-review](skills/spec-review/SKILL.md),
   [baseline](skills/baseline/SKILL.md)
 - 이 저장소를 고칠 때: [CLAUDE.md](CLAUDE.md)
+- 이 저장소의 제품 결정과 그 까닭: [docs/decisions.tsv](docs/decisions.tsv)
 - 구성은 mattpocock/skills 저장소의 방식(스킬 단위, 플러그인과 폴더 복사, 저장소마다 한 번 돌리는 설치 스킬)을 따랐다.
 - 라이선스: [MIT](LICENSE)
